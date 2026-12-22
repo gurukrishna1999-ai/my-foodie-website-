@@ -1,0 +1,51 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Foodie - Food Delivery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>🍔 Foodie</h2>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#menu">Menu</a>
+        <a href="#cart">Cart 🛒</a>
+    </nav>
+</header>
+
+<section class="hero" id="home">
+    <div>
+        <h1>Delicious Food<br>Delivered To You!</h1>
+        <p>Order your favourite food anytime, anywhere.</p>
+        <a href="#menu" class="btn">Order Now</a>
+    </div>
+</section>
+
+<section id="menu">
+    <h2 class="heading">Our Popular Foods</h2>
+
+    <input type="text" id="search"
+    placeholder="Search your food..." oninput="searchFood()">
+
+    <div class="food-container" id="foodList"></div>
+</section>
+
+<section id="cart">
+    <h2 class="heading">🛒 Your Cart</h2>
+    <div id="cartItems"></div>
+    <h3 id="total">Total: ₹0</h3>
+    <button class="btn" onclick="placeOrder()">Place Order</button>
+</section>
+
+<footer>
+    <p>© 2026 Foodie | Fresh Food, Fast Delivery ❤️</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
